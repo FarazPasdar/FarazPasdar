@@ -27,16 +27,6 @@ and continuously improving my skills through hands-on projects.
 - Clean Code Principles
 - Modern Front-End Development
 
-## Featured Projects
-
-### Content Management System (CMS)
-
-A multi-page dashboard built with Vanilla JavaScript,
-featuring product and user management, pagination,
-theme switching, and local storage.
-
-[Explore my repositories](https://github.com/FarazPasdar?tab=repositories)
-
 ## GitHub Statistics
 
 <p align="center">
